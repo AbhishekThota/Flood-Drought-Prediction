@@ -1,0 +1,57 @@
+{
+  "test_period": "2006-2015",
+  "sequences": {
+    "train": 28440,
+    "val": 3600,
+    "test": 3600
+  },
+  "rainfall_forecast": {
+    "lstm_gru": {
+      "mae_mm": 35.72,
+      "rmse_mm": 64.18,
+      "monsoon_mae_mm": 72.82
+    },
+    "climatology": {
+      "mae_mm": 37.73,
+      "rmse_mm": 63.95,
+      "monsoon_mae_mm": 73.63
+    },
+    "same_month_last_year": {
+      "mae_mm": 47.88,
+      "rmse_mm": 85.55
+    }
+  },
+  "flood_risk_detection": {
+    "events": 95,
+    "predicted": 474,
+    "tp": 40,
+    "precision": 0.084,
+    "recall": 0.421,
+    "f1": 0.141,
+    "threshold": 0.7,
+    "baseline_point_forecast": {
+      "events": 95,
+      "predicted": 0,
+      "tp": 0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0
+    }
+  },
+  "drought_detection_spi3": {
+    "events": 877,
+    "predicted": 646,
+    "tp": 501,
+    "precision": 0.776,
+    "recall": 0.571,
+    "f1": 0.658,
+    "baseline_climatology_target_month": {
+      "events": 877,
+      "predicted": 351,
+      "tp": 302,
+      "precision": 0.86,
+      "recall": 0.344,
+      "f1": 0.492
+    }
+  }
+}
